@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.gallery {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100svh;
+    background-color: #fff;
+    cursor: grab;
+    touch-action: none;
+    overflow: hidden;
+}
+
+.gallery:active {
+    cursor: grabbing;
+}
+
+.gallery::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient( ellipse at center, rgba(255, 255, 255, 0) 35%, rgba(255, 255, 255, 0.6) 65%, rgba(255, 255, 255, 1) 90%);
+    pointer-events: none;
+}
